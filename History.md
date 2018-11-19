@@ -1,0 +1,1 @@
+SDN Sandbox is a *really* fast refactoring of scripts that I wrote for myself to rapidly create online labs for SDN using SCVMM. The SCVMM scripts have been stripped out and replaced with a streamlined version that uses Windows Admin Center for the management of Microsoft SDN.
