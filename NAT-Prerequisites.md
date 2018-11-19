@@ -1,0 +1,1 @@
+If you wish the environment to have internet access in the Sandbox, create a VMswitch on the FIRST host that maps to a NIC on a network that has internet access the network should use DHCP. The configuration file will need to be updated to include the name of the VMswitch to use for NAT. (Example: ``natExternalVMSwitchName = "Internet"``)
