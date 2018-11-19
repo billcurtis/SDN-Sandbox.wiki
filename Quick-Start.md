@@ -1,4 +1,3 @@
-# Quick Start
 
 Here are the steps to get SDN Sandbox up and running on a **single host** :
 
